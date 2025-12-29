@@ -1,0 +1,28 @@
+# Core
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+sqlalchemy==2.0.23
+python-dotenv==1.0.0
+
+# AI & RAG
+langchain==0.0.350
+chromadb==0.4.22
+sentence-transformers==2.2.2
+pypdf==3.17.4
+requests==2.31.0
+
+# Voice (optional - can skip if issues)
+# speechrecognition==3.10.0
+# pyttsx3==2.90
+# pydub==0.25.1
+
+# Image processing (optional)
+pillow==10.1.0
+# pytesseract==0.3.10  # Requires Tesseract OCR installed
+
+# Other
+geopy==2.4.0
+aiofiles==23.2.1
